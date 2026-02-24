@@ -1,0 +1,3 @@
+<mb-dynamic-form [config]="loginConfig" />
+
+<button nz-button nzType="primary" nzBlock (click)="login()" [disabled]="dynamicForm?.form?.invalid">Login</button>
